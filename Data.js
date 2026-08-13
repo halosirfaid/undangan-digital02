@@ -1,7 +1,7 @@
 // FILE DATA MEMPELAI (Klien tinggal diganti di sini)
 const dataMempelai = {
     idUndangan: "Hafizh-Hafizah", // Sesuai ID tujuan Google Sheets kamu
-    tglCountdown: "July 25, 2026 09:00:00", // Format: Bulan Tanggal, Tahun Jam:Menit:Detik
+    tglCountdown: "August 25, 2026 09:00:00", // Format: Bulan Tanggal, Tahun Jam:Menit:Detik
     namaChatSingle: "Hafizh & Hafizah",
     namaChatGrup: "Keluarga & Sahabat Hafizh & Hafizah",   
 
@@ -35,7 +35,7 @@ const dataMempelai = {
 
     // 3. Data Acara Akad Nikah
     akad: {
-        tanggal: "Kamis, 23 Juli 2026",
+        tanggal: "Kamis, 23 August 2026",
         jam: "09.00 - 12.00 WITA",
         tempat: "Desa Tabunganen, Kapuas Kuala",
         foto: "5.jpg",
